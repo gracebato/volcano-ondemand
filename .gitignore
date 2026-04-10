@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+conda-env/
+*.yml
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Data (IMPORTANT for your case)
+data/
+*.h5
+*.nc
+*.tif
+*.grd
+
+# Outputs / results
+results/
+outputs/
+*.json
+
+# Temporary files
+tmp/
+*.tmp
